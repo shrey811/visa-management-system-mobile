@@ -1,0 +1,101 @@
+{
+  "TravelPurposeEnum": [
+    { "label": "Tourism", "value": "TOURISM" },
+    { "label": "Business", "value": "BUSINESS" },
+    { "label": "Medical", "value": "MEDICAL" },
+    { "label": "Family Visit", "value": "FAMILY_VISIT" },
+    { "label": "Conference", "value": "CONFERENCE" },
+    { "label": "Other", "value": "OTHER" }
+  ],
+  "EmployymentStatusEnum": [
+  
+    { "label": "Self Employed", "value": "SELF_EMPLOYED" },
+    { "label": "Employed", "value": "EMPLOYED" }
+  ],
+  "HomeCountryOwnershipStatusEnum": [
+    { "label": "Rent", "value": "RENT" },
+    { "label": "Owner", "value": "OWNER" },
+    { "label": "Family", "value": "FAMILY" },
+    { "label": "Other", "value": "OTHER" }
+  ],
+  "StudyGapReasonEnum": [
+    { "label": "Employment", "value": "EMPLOYMENT" },
+    { "label": "Health Issues", "value": "HEALTH_ISSUES" },
+    { "label": "Family Issues", "value": "FAMILY_ISSUES" },
+    { "label": "Travel", "value": "TRAVEL" },
+    { "label": "Research", "value": "RESEARCH" },
+    { "label": "Other", "value": "OTHER" }
+  ],
+  "FundSourceEnum": [
+    { "label": "Self", "value": "SELF" },
+    { "label": "Parents", "value": "PARENTS" },
+    { "label": "Spouse", "value": "SPOUSE" },
+    { "label": "Employer", "value": "EMPLOYER" },
+    { "label": "Organization", "value": "ORGANIZATION" },
+    { "label": "Scholarship", "value": "SCHOLARSHIP" },
+    { "label": "Other", "value": "OTHER" }
+  ],
+  "FamilyRelationEnum": [
+    { "label": "Father", "value": "FATHER" },
+    { "label": "Mother", "value": "MOTHER" },
+    { "label": "Sister", "value": "SISTER" },
+    { "label": "Brother", "value": "BROTHER" },
+    { "label": "Grandmother", "value": "GRANDMOTHER" },
+    { "label": "Grandfather", "value": "GRANDFATHER" },
+    { "label": "Spouse", "value": "SPOUSE" },
+    { "label": "Aunt", "value": "AUNT" },
+    { "label": "Uncle", "value": "UNCLE" },
+    { "label": "Cousin", "value": "COUSIN" },
+    { "label": "Other", "value": "OTHER" }
+  ],
+  "RelativeStatusEnum": [
+    { "label": "Permanent Resident", "value": "PERMANENT_RESIDENT" },
+    { "label": "Citizen", "value": "CITIZEN" },
+    { "label": "Work Visa Holder", "value": "WORK_VISA_HOLDER" },
+    { "label": "Student Visa Holder", "value": "STUDENT_VISA_HOLDER" },
+    { "label": "Temporary Resident", "value": "TEMPORARY_RESIDENT" },
+    { "label": "Visitor Visa Holder", "value": "VISITOR_VISA_HOLDER" },
+    { "label": "Asylum Seeker", "value": "ASYLUM_SEEKER" },
+    { "label": "Refugee", "value": "REFUGEE" },
+    { "label": "Undocumented", "value": "UNDOCUMENTED" },
+    { "label": "Dependent Visa Holder", "value": "DEPENDENT_VISA_HOLDER" },
+    { "label": "Green Card Applicant", "value": "GREEN_CARD_APPLICANT" },
+    { "label": "Retired Resident", "value": "RETIRED_RESIDENT" },
+    { "label": "Diplomatic Visa Holder", "value": "DIPLOMATIC_VISA_HOLDER" },
+    { "label": "No Legal Status", "value": "NO_LEGAL_STATUS" },
+    { "label": "Unknown", "value": "UNKNOWN" }
+  ],
+  "SupportSystemProspectEnum": [
+    { "label": "Strong", "value": "STRONG" },
+    { "label": "Moderate", "value": "MODERATE" },
+    { "label": "Minimal", "value": "MINIMAL" },
+    { "label": "None", "value": "NONE" }
+  ],
+   "FamilySupportSystemProspectEnum": [
+    { "label": "Both financial and emotional support from immediate family", "value": "Both financial and emotional support from immediate family" },
+    { "label": "Emotional support from immediate family", "value": "Emotional support from immediate family" },
+    { "label": "Limited support due to family circumstances", "value": "Limited support due to family circumstances" },
+    { "label": "No support from immediate family", "value": "No support from immediate family" }
+  ],
+  "FamilySupportSystemEnum": [
+    { "label": "Both financial and emotional support from immediate family", "value": "Both financial and emotional support from immediate family" },
+    { "label": "Emotional support from immediate family", "value": "Emotional support from immediate family" },
+    { "label": "Limited support due to family circumstances", "value": "Limited support due to family circumstances" },
+    { "label": "No support from immediate family", "value": "No support from immediate family" }
+  ],
+  "JobProspectsEnum": [
+    { "label": "Job offer or high demand in home country", "value": "Job offer or high demand in home country" },
+    { "label": "Moderate opportunity", "value": "Moderate opportunity" },
+    { "label": "Limited opportunities currently", "value": "imited opportunities currently" },
+    { "label": "No opportunities identified yet", "value": "No opportunities identified yet" }
+  ],
+  "EducationLevelEnum": [
+    { "label": "Bachelor", "value": "BACHELOR" },
+    { "label": "Master", "value": "MASTER" },
+    { "label": "PhD", "value": "PHD" }
+  ],
+  "SourceOfFundEnum": [
+    { "label": "Bank Balance", "value": "BANK_BALANCE" },
+    { "label": "Education Loan", "value": "EDUCATION_LOAN" }
+  ]
+}

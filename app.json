@@ -1,0 +1,82 @@
+{
+  "expo": {
+    "name": "Visa For Success",
+    "slug": "visaforsuccess-mobile",
+    "version": "1.0.0",
+    "scheme": "visaforsuccess",
+    "orientation": "portrait",
+    "icon": "./src/assets/appicon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./src/assets/appicon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.visaforsuccess.mobile",
+      "icon": "./src/assets/appicon.png",
+      "googleServicesFile": "./GoogleService-Info.plist",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "CFBundleURLTypes": [
+          {
+            "CFBundleURLSchemes": [
+              "visaforsuccess"
+            ]
+          }
+        ]
+      }
+    },
+    "android": {
+      "package": "com.visaforsuccess.mobile",
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/appicon.png",
+        "backgroundColor": "#ffffff",
+        "monochromeImage": "./src/assets/appicon.png"
+      },
+      "icon": "./src/assets/appicon.png",
+      "edgeToEdgeEnabled": true,
+      "googleServicesFile": "./google-services.json",
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "visaforsuccess",
+              "host": "payment"
+            }
+          ],
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ]
+        }
+      ],
+      "permissions": [
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "web": {
+      "favicon": "./src/assets/appicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "306db0d2-ebf0-444b-b580-0ac123eb4f96"
+      }
+    },
+    "plugins": [
+      [
+        "@react-native-google-signin/google-signin",
+        {
+          "iosUrlScheme": "com.googleusercontent.apps.886353914169-it5ionqqm3ffps38vou7ucmfrlp2aafr"
+        }
+      ],
+      "@react-native-firebase/app",
+      "@react-native-firebase/messaging",
+      "expo-build-properties"
+    ]
+  }
+}
