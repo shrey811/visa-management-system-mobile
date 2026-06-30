@@ -121,6 +121,9 @@ Thumbs.db
 .env.test.local
 .env.production.local
 
+# Firebase config (contains sensitive values)
+src/config/firebase.ts
+
 # TypeScript
 *.tsbuildinfo
 *.d.ts.map
